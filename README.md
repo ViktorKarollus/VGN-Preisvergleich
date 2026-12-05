@@ -1,7 +1,7 @@
 # VGN Ticketpreisvergleich
 
 Dieses Projekt vergleicht die Kosten verschiedener Ticketoptionen im VGN-Gebiet und visualisiert die Ergebnisse in einem Diagramm.
-## vgn-preisvergleich.karollusvik.de
+## https://vokabeltrainer.karollusvik.de
 ## Verglichene Ticketarten
 
 - Deutschlandticket
